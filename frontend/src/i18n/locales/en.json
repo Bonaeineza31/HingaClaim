@@ -1,0 +1,10 @@
+{
+  "navbar": {
+    "home": "Home",
+    "track": "Track claim",
+    "login": "Official login"
+  },
+  "home": {
+    "welcome": "Welcome to HingaClaim"
+  }
+}

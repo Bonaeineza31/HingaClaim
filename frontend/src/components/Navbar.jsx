@@ -1,4 +1,5 @@
 import { GiPlantRoots } from "react-icons/gi";
+import LanguageSwitcher from "./LanguageSwitcher.jsx";
 import "../styles/navbar.css";
 
 const Navbar = () => {
@@ -8,6 +9,7 @@ const Navbar = () => {
         <GiPlantRoots className="navbar-icon" />
         <span>HingaClaim</span>
       </div>
+      <LanguageSwitcher />
     </nav>
   );
 };

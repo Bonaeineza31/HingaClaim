@@ -1,0 +1,20 @@
+.lang-switcher {
+  display: flex;
+  border: 1px solid #fff;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.lang-switcher button {
+  padding: 0.3rem 0.7rem;
+  border: none;
+  background: transparent;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.lang-switcher button.active {
+  background: #fff;
+  color: #2e7d32;
+}
