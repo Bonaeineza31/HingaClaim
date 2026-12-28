@@ -1,0 +1,15 @@
+{
+  "navbar": {
+    "home": "Ahabanza",
+    "track": "Kurikirana ikirego",
+    "login": "Kwinjira (Abayobozi)",
+    "badge": "Igerageza"
+  },
+  "home": {
+    "welcome": "Murakaza neza kuri HingaClaim."
+  },
+  "theme": {
+    "dark": "Hindura ube umwijima",
+    "light": "Hindura ube urumuri"
+  }
+}

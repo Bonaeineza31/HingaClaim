@@ -1,0 +1,15 @@
+{
+  "navbar": {
+    "home": "Home",
+    "track": "Track claim",
+    "login": "Official login",
+    "badge": "Pilot"
+  },
+  "home": {
+    "welcome": "Welcome to HingaClaim."
+  },
+  "theme": {
+    "dark": "Switch to dark mode",
+    "light": "Switch to light mode"
+  }
+}

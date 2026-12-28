@@ -1,0 +1,42 @@
+/* Colours only. Components use var(--color-*), never raw hex values. */
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  --color-bg: #f3b13c;            /* harvest gold */
+  --color-text: #12352a;          /* forest ink */
+  --color-text-muted: #3d5a4c;
+  --color-heading: #12352a;
+  --color-cream: #fbf6ea;
+  --color-primary: #1f6b45;       /* banana leaf */
+  --color-on-primary: #fbf6ea;
+  --color-accent: #c8461e;        /* red earth, kept for urgency */
+
+  --color-chip-bg: #ffffff;
+  --color-chip-text: #12352a;
+  --color-chip-solid-bg: #12352a;
+  --color-chip-solid-text: #ffffff;
+  --color-shadow: rgb(0 0 0 / 14%);
+  --color-focus: #12352a;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-bg: #0e2a20;            /* savanna at night */
+  --color-text: #fbf6ea;
+  --color-text-muted: #b9c9bd;
+  --color-heading: #f3b13c;
+  --color-cream: #fbf6ea;
+  --color-primary: #f3b13c;
+  --color-on-primary: #12352a;
+  --color-accent: #e8693f;
+
+  --color-chip-bg: #1b4334;
+  --color-chip-text: #fbf6ea;
+  --color-chip-solid-bg: #f3b13c;
+  --color-chip-solid-text: #12352a;
+  --color-shadow: rgb(0 0 0 / 35%);
+  --color-focus: #f3b13c;
+}

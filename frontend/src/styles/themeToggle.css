@@ -1,0 +1,7 @@
+/* Round version of .chip */
+
+.theme-toggle {
+  width: var(--tap-size);
+  padding: 0;
+  font-size: 1.15rem;
+}
