@@ -1,0 +1,26 @@
+/* All colours live here. Components use var(--name), never raw colours. */
+
+:root,
+[data-theme="light"] {
+  --color-bg: #f7f9f5;
+  --color-surface: #ffffff;
+  --color-text: #1f2d1f;
+  --color-text-muted: #5b6b5b;
+  --color-primary: #2e7d32;
+  --color-on-primary: #ffffff;
+  --color-border: #dfe6dc;
+  --color-navbar-bg: #2e7d32;
+  --color-navbar-text: #ffffff;
+}
+
+[data-theme="dark"] {
+  --color-bg: #121812;
+  --color-surface: #1c241c;
+  --color-text: #e6eee6;
+  --color-text-muted: #9fb09f;
+  --color-primary: #66bb6a;
+  --color-on-primary: #0f1a0f;
+  --color-border: #2c382c;
+  --color-navbar-bg: #1c241c;
+  --color-navbar-text: #e6eee6;
+}

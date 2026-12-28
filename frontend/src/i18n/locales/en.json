@@ -6,5 +6,9 @@
   },
   "home": {
     "welcome": "Welcome to HingaClaim"
+  },
+  "theme": {
+    "dark": "Switch to dark mode",
+    "light": "Switch to light mode"
   }
 }

@@ -1,6 +1,6 @@
 .lang-switcher {
   display: flex;
-  border: 1px solid #fff;
+  border: 1px solid var(--color-navbar-text);
   border-radius: 6px;
   overflow: hidden;
 }
@@ -9,12 +9,12 @@
   padding: 0.3rem 0.7rem;
   border: none;
   background: transparent;
-  color: #fff;
+  color: var(--color-navbar-text);
   font-weight: 600;
   cursor: pointer;
 }
 
 .lang-switcher button.active {
-  background: #fff;
-  color: #2e7d32;
+  background: var(--color-navbar-text);
+  color: var(--color-navbar-bg);
 }

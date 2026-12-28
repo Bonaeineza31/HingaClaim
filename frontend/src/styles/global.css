@@ -1,3 +1,5 @@
+@import "./theme.css";
+
 * {
   margin: 0;
   padding: 0;
@@ -6,6 +8,7 @@
 
 body {
   font-family: system-ui, sans-serif;
-  color: #1f2d1f;
-  background: #f7f9f5;
+  color: var(--color-text);
+  background: var(--color-bg);
+  transition: background 0.2s, color 0.2s;
 }
