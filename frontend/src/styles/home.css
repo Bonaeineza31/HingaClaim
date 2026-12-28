@@ -1,3 +1,9 @@
 .home {
-  padding: 3rem 2rem;
+  min-height: 100svh;
+  padding: calc(var(--nav-height) + 6vh) var(--pad) var(--space-8);
+}
+
+.home h1 {
+  max-width: 12ch;
+  font-size: var(--text-hero);
 }

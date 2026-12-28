@@ -2,10 +2,11 @@
   "navbar": {
     "home": "Home",
     "track": "Track claim",
-    "login": "Official login"
+    "login": "Official login",
+    "badge": "Pilot"
   },
   "home": {
-    "welcome": "Welcome to HingaClaim"
+    "welcome": "Welcome to HingaClaim."
   },
   "theme": {
     "dark": "Switch to dark mode",

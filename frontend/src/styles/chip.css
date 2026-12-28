@@ -1,0 +1,41 @@
+/* Shared pill style used by navbar controls (and later, buttons and links). */
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--tap-size);
+  padding: 0 1.1rem;
+  border: none;
+  border-radius: var(--radius-full);
+  background: var(--color-chip-bg);
+  color: var(--color-chip-text);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: var(--shadow-hard);
+  transition:
+    transform var(--duration-lift) var(--ease-out),
+    box-shadow var(--duration-lift) var(--ease-out);
+}
+
+.chip--solid {
+  background: var(--color-chip-solid-bg);
+  color: var(--color-chip-solid-text);
+}
+
+.chip:active {
+  transform: translateY(1px) scale(0.97);
+  box-shadow: 0 1px 0 var(--color-shadow);
+  transition-duration: var(--duration-press);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .chip:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-hard-lifted);
+  }
+}

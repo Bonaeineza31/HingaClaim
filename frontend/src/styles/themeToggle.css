@@ -1,17 +1,7 @@
-.theme-toggle {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 2.2rem;
-  height: 2.2rem;
-  border: 1px solid var(--color-navbar-text);
-  border-radius: 50%;
-  background: transparent;
-  color: var(--color-navbar-text);
-  font-size: 1.1rem;
-  cursor: pointer;
-}
+/* Round version of .chip */
 
-.theme-toggle:hover {
-  opacity: 0.8;
+.theme-toggle {
+  width: var(--tap-size);
+  padding: 0;
+  font-size: 1.15rem;
 }

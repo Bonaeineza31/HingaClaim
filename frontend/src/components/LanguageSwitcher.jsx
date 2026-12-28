@@ -1,23 +1,32 @@
 import { useTranslation } from "react-i18next";
+import "../styles/chip.css";
 import "../styles/languageSwitcher.css";
+
+const LANGUAGES = [
+  { code: "rw", label: "RW", name: "Kinyarwanda" },
+  { code: "en", label: "EN", name: "English" },
+];
 
 const LanguageSwitcher = () => {
   const { i18n } = useTranslation();
 
-  const changeLanguage = (lang) => {
-    i18n.changeLanguage(lang);
-    localStorage.setItem("lang", lang);
+  const changeLanguage = (code) => {
+    i18n.changeLanguage(code);
+    localStorage.setItem("lang", code);
   };
 
   return (
-    <div className="lang-switcher">
-      {["rw", "en"].map((lang) => (
+    <div className="chip lang-switcher" role="group" aria-label="Language / Ururimi">
+      {LANGUAGES.map(({ code, label, name }) => (
         <button
-          key={lang}
-          className={i18n.language === lang ? "active" : ""}
-          onClick={() => changeLanguage(lang)}
+          key={code}
+          type="button"
+          lang={code}
+          aria-label={name}
+          aria-pressed={i18n.language === code}
+          onClick={() => changeLanguage(code)}
         >
-          {lang.toUpperCase()}
+          {label}
         </button>
       ))}
     </div>

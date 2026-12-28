@@ -10,8 +10,13 @@ const useTheme = () => {
   const [theme, setTheme] = useState(getInitialTheme);
 
   useEffect(() => {
-    document.documentElement.setAttribute("data-theme", theme);
+    const root = document.documentElement;
+    root.setAttribute("data-theme", theme);
     localStorage.setItem("theme", theme);
+
+    // Match the phone's status bar to the page colour
+    const pageBg = getComputedStyle(root).getPropertyValue("--color-bg").trim();
+    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", pageBg);
   }, [theme]);
 
   const toggleTheme = () => setTheme((prev) => (prev === "dark" ? "light" : "dark"));
